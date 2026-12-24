@@ -1,6 +1,7 @@
 # Carnet d’été
 
 Application responsive React + TypeScript + React Router.
+
 Elle propose deux modes de fonctionnement **mutuellement exclusifs** :
 - **Démo** (`VITE_APP_MODE=demo`) : données fictives, persistées dans `localStorage`, aucun backend requis.
 - **API** (`VITE_APP_MODE=api`) : requêtes exclusivement vers une API Flask + Redis.
@@ -20,3 +21,4 @@ Décompresser l’archive, ouvrir un terminal dans `carnet-ete`, puis :
 pnpm install
 cp env.example .env.local
 pnpm dev --host 127.0.0.1
+```
